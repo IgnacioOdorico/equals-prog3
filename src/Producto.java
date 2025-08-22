@@ -25,16 +25,16 @@ public class Producto {
 
     @Override
     public boolean equals(Object obj) {
-        if (this == obj) return true; // mismo objeto en memoria
-        if (obj == null || getClass() != obj.getClass()) return false; // null o clase distinta
+        if (this == obj) return true;
+        if (obj == null || getClass() != obj.getClass()) return false;
 
         Producto producto = (Producto) obj;
-        return Objects.equals(codigo, producto.codigo); // igualdad por código
+        return Objects.equals(codigo, producto.codigo); // Igualdad por código
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(codigo); // coherencia con equals
+        return Objects.hash(codigo); // Consistente con equals
     }
 
     @Override
